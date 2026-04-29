@@ -1,0 +1,2 @@
+# PataraCoin
+Валюта
