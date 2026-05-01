@@ -1,2 +1,2 @@
 # PataraCoin
-Валюта
+ВалютаEQDs5grN1WALHFJdGjvE-2Ila-lx4oF4qvJhnUnEIk7VfpAX
